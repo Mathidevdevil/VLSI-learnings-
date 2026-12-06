@@ -3564,3 +3564,7 @@ It can eventually cause:
 - Reliability problems
 - Metal degradation
 It is controlled by ensuring current density stays within technology limits.
+
+
+
+hold violation occurs when data reaches the capture flip-flop too early after the active clock edge
