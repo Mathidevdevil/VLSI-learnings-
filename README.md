@@ -442,7 +442,7 @@ Setup time is the minimum amount of time before the active clock edge during whi
 Example:
 If setup time = 2 ns, data must be stable at least 2 ns before the clock edge.
 
-
+digital electronics 
 What is Hold Time? 
 Answer:
 Hold time is the minimum amount of time after the active clock edge during which the input data must remain stable so that the flip-flop correctly captures the data.
