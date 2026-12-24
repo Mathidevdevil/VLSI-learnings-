@@ -15,7 +15,7 @@ by# VLSI-learnings-
 ### Key Concepts
 - Logic gates are the building blocks of digital circuits.
 - They operate on binary inputs (0 and 1).
-- Each gate performs a specific logical operation.
+- Each gate performs a specific logical Truth tablet 
 
 ### Truth Tables
 
