@@ -11,7 +11,7 @@ by# VLSI-learnings-
 - NOR Gate
 - XOR Gate
 - XNOR Gate
-__
+__----
 ### Key Concepts
 - Logic gates are the building blocks of digital circuits.
 - They operate on binary inputs (0 and 1).
