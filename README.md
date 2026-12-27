@@ -1323,7 +1323,7 @@ Metal 1 ─────────
 
 It allows signals or power to move between metal layers.
 
-----------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------------------
 What is Clock Latency?
 Clock latency is the time taken for the clock signal to travel from the clock source to the clock pin of a flip-flop.
 There are two common types:
