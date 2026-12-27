@@ -294,7 +294,7 @@ A Decoder converts binary information into multiple output lines.
 
 ## Status
 
-
+---------------------------------------------------------------
 
 # Day 5 - Sequential Circuits
 
