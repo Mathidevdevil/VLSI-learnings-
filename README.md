@@ -1358,7 +1358,7 @@ OCV = On-Chip Variation.
 It accounts for variations in transistor and interconnect behavior within the same chip.
 Because different parts of a chip may not behave identically, timing analysis applies appropriate variation/derating models.
 
-------------------------
+----------------------------------------------------------------------------------------------------------------------------------
 What is AOCV?
 AOCV = Advanced On-Chip Variation.
 AOCV provides more refined timing derating than basic OCV by considering factors such as:
