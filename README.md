@@ -1241,7 +1241,7 @@ V = I × R
 
 Excessive IR drop can reduce the voltage available to cells and may affect circuit performance and reliability.
 
------------------------------
+---------------------------------------------------------------------------------------------------------------------
 
 What is Electromigration (EM)?
 
