@@ -1073,7 +1073,7 @@ Synthesis
 Gate-level Netlist
 The synthesis tool tries to meet requirements such as timing, area, and power.
 
----------------
+-------------------------------------------------------------------------------------------------
 What is STA?
 STA stands for Static Timing Analysis.
 It analyzes whether a digital design meets its timing requirements without applying simulation test vectors.
